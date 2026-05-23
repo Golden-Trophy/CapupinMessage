@@ -1,0 +1,9 @@
+Welcome to Capuchin!
+
+Version 1.1.9 is now live.
+- Made more stuff grabable
+- Added new Image Boards!
+- Removed small area
+- Added various leaderboards
+
+Have fun!
