@@ -1,9 +1,7 @@
 Welcome to Capuchin!
 
-Version 0.7 is now live.
-- Added new shop revamp!
-- Signs on map entrences
-- Level 2 coming soon!
-- Disco room remake in progress.
+Version 0.8 is now live.
+- Swap servers + PlayFab to mine
+- Fixed culling in shop
 
 Have fun!
