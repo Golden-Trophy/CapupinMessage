@@ -1,9 +1,9 @@
 Welcome to Capuchin!
 
-Version 1.1.9 is now live.
-- Made more stuff grabable
-- Added new Image Boards!
-- Removed small area
-- Added various leaderboards
+Version 0.7 is now live.
+- Added new shop revamp!
+- Signs on map entrences
+- Level 2 coming soon!
+- Disco room remake in progress.
 
 Have fun!
